@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Настрой цвет, иллюстрацию и надпись значка и скачай эскиз в PNG.">
+  <meta name="theme-color" content="#fbf9f5">
+  <title>Конструктор — Pin Planet</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header"><div class="wrap header-layout">
+    <a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="studio.html" aria-current="page">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html">Обратная связь</a></nav>
+    <a class="header-action" href="studio.html">Собрать значок <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="main">
+
+  <section class="wrap inner-section">
+    <div class="page-intro"><p class="eyebrow"><span></span> МАСТЕРСКАЯ PIN PLANET</p><h1>Собери <em>свой значок.</em></h1><p class="lede">Выбери цвет, мотив и надпись. Готовый эскиз можно скачать.</p></div>
+    <div class="studio-layout">
+      <div class="canvas-panel"><span class="canvas-label">ПРЕДПРОСМОТР · 58 ММ</span><canvas id="badge" width="720" height="720" aria-label="Предпросмотр значка">Для просмотра эскиза нужен браузер с поддержкой Canvas.</canvas></div>
+      <form id="studio-form" class="panel">
+        <fieldset><legend>Цвет основы</legend><div class="swatches">
+          <label title="Розовый"><input type="radio" name="color" value="#f39aaa" checked><span style="--swatch:#f39aaa" aria-hidden="true"></span><span class="sr-only">Розовый</span></label>
+          <label title="Медовый"><input type="radio" name="color" value="#f8cf76"><span style="--swatch:#f8cf76" aria-hidden="true"></span><span class="sr-only">Медовый</span></label>
+          <label title="Сиреневый"><input type="radio" name="color" value="#d4b8ef"><span style="--swatch:#d4b8ef" aria-hidden="true"></span><span class="sr-only">Сиреневый</span></label>
+          <label title="Мятный"><input type="radio" name="color" value="#acd6c0"><span style="--swatch:#acd6c0" aria-hidden="true"></span><span class="sr-only">Мятный</span></label>
+          <label title="Тёмный"><input type="radio" name="color" value="#252139"><span style="--swatch:#252139" aria-hidden="true"></span><span class="sr-only">Тёмный</span></label>
+        </div></fieldset>
+        <label for="motive">Мотив</label><select id="motive" name="motive"><option value="planet">Планета</option><option value="star">Звезда</option><option value="smile">Улыбка</option><option value="none">Без мотива</option></select>
+        <label for="inscription">Надпись</label><input type="text" id="inscription" name="inscription" value="МОЯ ПЛАНЕТА" maxlength="20" aria-describedby="limit"><small id="limit">До 20 символов</small>
+        <label for="upload-art">Своё изображение <small>(по желанию)</small></label><div class="file-control"><input type="file" id="upload-art" accept="image/png,image/jpeg,image/webp" aria-describedby="image-hint"><span aria-hidden="true" class="file-trigger">Выбрать файл</span><span aria-hidden="true" id="file-name">Файл не выбран</span></div><small id="image-hint">PNG, JPEG или WebP до 8 МБ</small>
+        <button id="remove-image" type="button" class="text-button" hidden>Убрать изображение</button>
+        <div class="studio-actions"><button type="submit" class="button primary">Скачать PNG <span aria-hidden="true">↓</span></button><button type="reset" class="text-button">Сбросить</button></div>
+        <p id="studio-status" class="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  </main>
+  <footer class="footer"><div class="wrap footer-layout"><a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a><nav aria-label="Навигация в подвале"><a href="catalog.html">Каталог</a><a href="studio.html">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html">Обратная связь</a></nav><small>Учебный проект Pin Planet</small></div></footer>
+</body>
+</html>

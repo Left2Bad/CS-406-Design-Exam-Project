@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог значков Pin Planet с фильтрацией по темам.">
+  <meta name="theme-color" content="#fbf9f5">
+  <title>Каталог — Pin Planet</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header"><div class="wrap header-layout">
+    <a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html" aria-current="page">Каталог</a><a href="studio.html">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html">Обратная связь</a></nav>
+    <a class="header-action" href="studio.html">Собрать значок <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="main">
+
+  <section class="wrap inner-section">
+    <div class="page-intro"><p class="eyebrow"><span></span> КОЛЛЕКЦИЯ PIN PLANET</p><h1>Каталог <em>значков.</em></h1><p class="lede">Выбери тему и открой карточку, чтобы рассмотреть дизайн.</p></div>
+    <div class="filter-bar"><div class="filters" role="group" aria-label="Тема значка">
+      <button type="button" data-filter="Все" aria-pressed="true">Все</button><button type="button" data-filter="Иллюстрации" aria-pressed="false">Иллюстрации</button><button type="button" data-filter="Животные" aria-pressed="false">Животные</button><button type="button" data-filter="Орнаменты" aria-pressed="false">Орнаменты</button>
+    </div><p id="catalog-count" class="count" aria-live="polite">Найдено: 6</p></div>
+    <div class="product-grid"><article class="card" data-kind="Иллюстрации"><button class="product" type="button" data-name="Тихий вечер" data-meta="Иллюстрации" data-desc="Костёр у воды и тёплый закат в сиреневых тонах." aria-haspopup="dialog"><span class="product-image"><img src="assets/quiet.webp" width="520" height="480" alt="Значок «Тихий вечер»"></span><span class="product-caption"><span><strong>Тихий вечер</strong><small>Иллюстрации</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article><article class="card" data-kind="Животные"><button class="product" type="button" data-name="Капибара" data-meta="Животные" data-desc="Капибара с чашкой среди розовых цветов." aria-haspopup="dialog"><span class="product-image"><img src="assets/capybara.webp" width="520" height="480" alt="Значок «Капибара»"></span><span class="product-caption"><span><strong>Капибара</strong><small>Животные</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article><article class="card" data-kind="Орнаменты"><button class="product" type="button" data-name="Солнце степи" data-meta="Орнаменты" data-desc="Бирюзово-золотая композиция с солнцем и орнаментом." aria-haspopup="dialog"><span class="product-image"><img src="assets/steppe.webp" width="520" height="480" alt="Значок «Солнце степи»"></span><span class="product-caption"><span><strong>Солнце степи</strong><small>Орнаменты</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article><article class="card" data-kind="Животные"><button class="product" type="button" data-name="Рыбка на удачу" data-meta="Животные" data-desc="Золотистая рыба на голубом фоне с водорослями." aria-haspopup="dialog"><span class="product-image"><img src="assets/fish.webp" width="520" height="480" alt="Значок «Рыбка на удачу»"></span><span class="product-caption"><span><strong>Рыбка на удачу</strong><small>Животные</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article><article class="card" data-kind="Орнаменты"><button class="product" type="button" data-name="Золотой орнамент" data-meta="Орнаменты" data-desc="Симметричный золотой узор на глубоком синем фоне." aria-haspopup="dialog"><span class="product-image"><img src="assets/ornament.webp" width="520" height="480" alt="Значок «Золотой орнамент»"></span><span class="product-caption"><span><strong>Золотой орнамент</strong><small>Орнаменты</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article><article class="card" data-kind="Иллюстрации"><button class="product" type="button" data-name="Осеннее колдовство" data-meta="Иллюстрации" data-desc="Чёрный кот в остроконечной шляпе среди тыкв." aria-haspopup="dialog"><span class="product-image"><img src="assets/witch.webp" width="520" height="480" alt="Значок «Осеннее колдовство»"></span><span class="product-caption"><span><strong>Осеннее колдовство</strong><small>Иллюстрации</small></span><span class="circle-arrow" aria-hidden="true">↗</span></span></button></article></div>
+    <p class="catalog-note">Учебная коллекция. Понравился стиль? <a class="text-link" href="studio.html">Собери свой значок →</a></p>
+  </section>
+  <dialog id="product-dialog" aria-labelledby="detail-name"><form method="dialog"><button class="dialog-close" aria-label="Закрыть карточку">×</button></form><img id="detail-image" alt="" width="520" height="480"><div class="dialog-copy"><p class="eyebrow" id="detail-meta"></p><h2 id="detail-name"></h2><p id="detail-desc"></p><a class="text-link" href="studio.html">Попробовать конструктор →</a></div></dialog>
+
+  </main>
+  <footer class="footer"><div class="wrap footer-layout"><a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a><nav aria-label="Навигация в подвале"><a href="catalog.html">Каталог</a><a href="studio.html">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html">Обратная связь</a></nav><small>Учебный проект Pin Planet</small></div></footer>
+</body>
+</html>

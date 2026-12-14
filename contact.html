@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма обратной связи Pin Planet для подготовки сообщения о дизайне значка.">
+  <meta name="theme-color" content="#fbf9f5">
+  <title>Обратная связь — Pin Planet</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header"><div class="wrap header-layout">
+    <a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Меню <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="studio.html">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html" aria-current="page">Обратная связь</a></nav>
+    <a class="header-action" href="studio.html">Собрать значок <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="main">
+
+  <section class="wrap inner-section">
+    <div class="contact-layout">
+      <div class="page-intro"><p class="eyebrow"><span></span> ОБРАТНАЯ СВЯЗЬ</p><h1>Давай<br><em>обсудим.</em></h1><p class="lede">Опиши идею для значка или оставь отзыв о коллекции.</p>
+        <p class="contact-email"><a href="mailto:support@pin-planet.org">support@pin-planet.org</a></p><div class="contact-sample"><span aria-hidden="true">✦</span><div><strong>Уже есть рисунок?</strong><p>Примерь его на значок в <a href="studio.html">конструкторе</a>.</p></div></div>
+      </div>
+      <form id="feedback" class="panel">
+        <h2>Твоё сообщение</h2><p class="form-note">Форма подготовит письмо. Отправка выполняется в твоём почтовом приложении.</p>
+        <label for="name">Имя</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="60" placeholder="Как к тебе обращаться?">
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com">
+        <label for="topic">Тема</label><select id="topic" name="topic"><option>Идея для значка</option><option>Вопрос о коллекции</option><option>Отзыв о сайте</option></select>
+        <label for="message">Сообщение</label><textarea id="message" name="message" required minlength="10" maxlength="600" rows="4" placeholder="Расскажи подробнее" aria-describedby="message-limit"></textarea><small id="message-limit">От 10 до 600 символов</small>
+        <button class="button primary" type="submit">Подготовить письмо <span aria-hidden="true">↗</span></button>
+        <p id="feedback-status" class="status" role="status"></p><div class="feedback-actions" hidden><a id="email-draft" class="text-link">Открыть в почте ↗</a><button type="button" id="download-draft" class="text-button">Скачать текст ↓</button></div>
+      </form>
+    </div>
+  </section>
+
+  </main>
+  <footer class="footer"><div class="wrap footer-layout"><a class="logo" href="index.html" aria-label="Pin Planet — главная"><span class="logo-icon" aria-hidden="true"><i></i></span><span>Pin Planet</span></a><nav aria-label="Навигация в подвале"><a href="catalog.html">Каталог</a><a href="studio.html">Конструктор</a><a href="about.html">О бренде</a><a href="contact.html">Обратная связь</a></nav><small>Учебный проект Pin Planet</small></div></footer>
+</body>
+</html>
